@@ -1,4 +1,4 @@
-# Sarasavi Pages — Web-Based Bookstore Platform
+# Sarasavi Pages - Web-Based Bookstore Platform
 
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.4-brightgreen.svg)](https://spring.io/projects/spring-boot)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black.svg)](https://nextjs.org/)
